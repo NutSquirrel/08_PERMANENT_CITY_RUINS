@@ -1,0 +1,157 @@
+# =====================================================================
+# GACDLL .gitignore — allowlist style (modeled on Community Patch)
+# Ignore everything by default; whitelist explicit file types.
+# =====================================================================
+
+# Ignore everything by default
+*
+
+# But allow directories so the structure is walkable
+!*/
+
+# ---------- Source code ----------
+!*.cpp
+!*.c
+!*.h
+!*.hpp
+!*.inl
+!*.inc
+
+# ---------- Mod data / scripts ----------
+!*.lua
+!*.sql
+!*.xml
+!*.json
+
+# ---------- Civ5 / ModBuddy specific ----------
+!*.modinfo
+!*.civ5proj
+!*.civ5mod
+!*.civ5pkg
+!*.Civ5Map
+
+# ---------- Visual Studio build files ----------
+!*.sln
+!*.vcxproj
+!*.filters
+!*.props
+!*.targets
+!*.natvis
+!*.rc
+!*.def
+
+# ---------- Compiled artifacts (shipped with the mod) ----------
+!*.dll
+!*.lib
+!*.pdb
+
+# ---------- Art source (GIMP) ----------
+!*.xcf
+
+# ---------- Art / binary assets ----------
+!*.dds
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.tga
+!*.bmp
+!*.ico
+
+# ---------- Civ5/Firaxis binary formats ----------
+!*.fpk
+!*.gr2
+!*.granny2
+!*.thn
+!*.thu
+!*.dge
+!*.bik
+!*.fsmxml
+!*.ftsxml
+!*.fxsxml
+!*.ggxml
+
+# ---------- Audio ----------
+!*.mp3
+!*.wav
+!*.ogg
+!*.wem
+!*.bnk
+
+# ---------- Documentation / config ----------
+!*.md
+!*.txt
+!*.rtf
+!*.yml
+!*.yaml
+!*.iss
+
+# ---------- Scripts ----------
+!*.bat
+!*.cmd
+!*.sh
+!*.ps1
+
+# ---------- Repo metadata ----------
+!*.gitignore
+!*.gitattributes
+!.gitmodules
+
+# =====================================================================
+# Explicit denies — build outputs that match allowlisted patterns above
+# =====================================================================
+
+# Visual Studio C++ outputs
+.vs/
+.vscode/
+BuildOutput/
+BuildTemp/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Bb]in/
+[Oo]bj/
+
+# ModBuddy outputs
+[Bb]uild/
+Packages/
+Output/
+
+# User-specific / cache files
+*.user
+*.userosscache
+*.suo
+*.aps
+*.sdf
+*.opensdf
+*.civ5suo
+*.cache
+*.VC.db
+*.VC.opendb
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.iobj
+*.idb
+*.ipdb
+*.exp
+*.obj
+
+# Resource compiler outputs
+CvGameCoreDLL_Expansion2/RC*
+
+# Auto-generated
+commit_id.inc
+Generated\ Files/
+ipch/
+
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.bak
+*~

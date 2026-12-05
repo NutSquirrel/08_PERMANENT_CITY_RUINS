@@ -1,0 +1,66 @@
+# =====================================================================
+# GACDLL .gitattributes — modeled on Community Patch
+# Civ5 modding is Windows-only; CRLF for source files.
+# =====================================================================
+
+# ---------- C++ source ----------
+*.cpp       eol=crlf
+*.c         eol=crlf
+*.h         eol=crlf
+*.hpp       eol=crlf
+*.inl       eol=crlf
+*.inc       eol=crlf
+
+# ---------- Mod data / scripts ----------
+*.lua       eol=crlf
+*.sql       eol=crlf
+*.xml       eol=crlf
+*.json      eol=crlf
+
+# ---------- Civ5 / ModBuddy ----------
+*.modinfo   eol=crlf
+*.civ5proj  eol=crlf
+*.civ5sln   eol=crlf
+
+# ---------- Visual Studio ----------
+*.sln       eol=crlf
+*.vcxproj   eol=crlf
+*.filters   eol=crlf
+*.props     eol=crlf
+*.targets   eol=crlf
+*.rc        eol=crlf
+
+# ---------- Documentation ----------
+*.md        eol=crlf
+*.txt       eol=crlf
+
+# ---------- Shell ----------
+*.bat       eol=crlf
+*.cmd       eol=crlf
+*.sh        eol=lf
+
+# ---------- Explicitly binary ----------
+*.ico       -text
+*.dds       -text
+*.xcf       -text
+*.png       -text
+*.jpg       -text
+*.tga       -text
+*.dll       -text
+*.lib       -text
+*.pdb       -text
+*.exe       -text
+*.gr2       -text
+*.granny2   -text
+*.fpk       -text
+*.thn       -text
+*.thu       -text
+*.dge       -text
+*.bik       -text
+*.civ5mod   -text
+*.civ5pkg   -text
+*.civ5map   -text
+*.mp3       -text
+*.wav       -text
+*.ogg       -text
+*.wem       -text
