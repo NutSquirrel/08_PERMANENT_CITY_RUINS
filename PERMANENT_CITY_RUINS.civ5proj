@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Deploy" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Default</Configuration>
+    <ProjectGuid>{BC3951C6-7081-407C-8C0C-5E3E7A2D48CD}</ProjectGuid>
+    <Name>[ADDON] Permanent City Ruins for Sapiens</Name>
+    <Guid>18537391-4166-466a-874b-6278d971a147</Guid>
+    <ModVersion>910</ModVersion>
+    <Stability>Stable</Stability>
+    <Teaser>[COLOR_POSITIVE_TEXT]Makes City Ruins permanent, with base yields and tourism from later technologies[ENDCOLOR].</Teaser>
+    <Description>[COLOR_POSITIVE_TEXT]Makes City Ruins permanent on the map, gives them Base Yields, and Tourism per Era.[ENDCOLOR].</Description>
+    <Authors>Snippps</Authors>
+    <SpecialThanks>Gaia</SpecialThanks>
+    <AffectsSavedGames>true</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>true</SupportsSinglePlayer>
+    <SupportsMultiplayer>true</SupportsMultiplayer>
+    <SupportsHotSeat>true</SupportsHotSeat>
+    <SupportsMac>true</SupportsMac>
+    <ReloadUnitSystem>false</ReloadUnitSystem>
+    <ReloadLandmarkSystem>false</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>false</ReloadStrategicViewSystem>
+    <ReloadAudioSystem>false</ReloadAudioSystem>
+    <HideSetupGame>false</HideSetupGame>
+    <AssemblyName>PERMANENT_CITY_RUINS</AssemblyName>
+    <RootNamespace>PERMANENT_CITY_RUINS</RootNamespace>
+    <ModDependencies>
+      <Association>
+        <Type>Mod</Type>
+        <Name>__Gaia's Core Mod__</Name>
+        <Id>ab0bea08-fb7a-4c23-9234-cbe5252552b6</Id>
+        <MinVersion>0</MinVersion>
+        <MaxVersion>999</MaxVersion>
+      </Association>
+      <Association>
+        <Type>Mod</Type>
+        <Name>__Sapiens__</Name>
+        <Id>44f5c666-4029-4199-a5d7-cd7da09937a2</Id>
+        <MinVersion>0</MinVersion>
+        <MaxVersion>999</MaxVersion>
+      </Association>
+    </ModDependencies>
+    <ModReferences>
+    </ModReferences>
+    <ModBlocks>
+    </ModBlocks>
+    <ModActions>
+      <Action>
+        <Set>OnModActivated</Set>
+        <Type>UpdateDatabase</Type>
+        <FileName>DB/Permanent_Ruins.sql</FileName>
+      </Action>
+    </ModActions>
+    <ModContent>
+    </ModContent>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Default' ">
+    <OutputPath>.</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Package Only' ">
+    <PackageMod>true</PackageMod>
+    <DeployMod>false</DeployMod>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Deploy Only' ">
+    <PackageMod>false</PackageMod>
+    <DeployMod>true</DeployMod>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="DB" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="DB\Permanent_Ruins.sql">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>False</ImportIntoVFS>
+    </Content>
+    <Content Include="PermanentCityRuins_ModInfo.txt">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>False</ImportIntoVFS>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Firaxis\ModBuddy\Civ5Mod.targets" />
+</Project>
