@@ -5,7 +5,7 @@
     <ProjectGuid>{BC3951C6-7081-407C-8C0C-5E3E7A2D48CD}</ProjectGuid>
     <Name>[ADDON] Permanent City Ruins for Sapiens</Name>
     <Guid>18537391-4166-466a-874b-6278d971a147</Guid>
-    <ModVersion>910</ModVersion>
+    <ModVersion>911</ModVersion>
     <Stability>Stable</Stability>
     <Teaser>[COLOR_POSITIVE_TEXT]Makes City Ruins permanent, with base yields and tourism from later technologies[ENDCOLOR].</Teaser>
     <Description>[COLOR_POSITIVE_TEXT]Makes City Ruins permanent on the map, gives them Base Yields, and Tourism per Era.[ENDCOLOR].</Description>
