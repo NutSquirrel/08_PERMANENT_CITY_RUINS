@@ -42,8 +42,8 @@
     </ModDependencies>
     <ModReferences>
     </ModReferences>
-    <ModBlocks>
-    </ModBlocks>
+    <ModBlockers>
+    </ModBlockers>
     <ModActions>
       <Action>
         <Set>OnModActivated</Set>
