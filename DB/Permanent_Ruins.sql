@@ -12,5 +12,6 @@ INSERT INTO Improvement_Yields (ImprovementType, YieldType, Yield) VALUES
 INSERT INTO Improvement_TechYieldChanges (ImprovementType, TechType, YieldType, Yield) VALUES
 	('IMPROVEMENT_CITY_RUINS', 'TECH_ARCHAEOLOGY', 'YIELD_TOURISM', 2),
 	('IMPROVEMENT_CITY_RUINS', 'TECH_FLIGHT', 'YIELD_TOURISM', 2);
+
 --====================================================================================================================
 UPDATE Sapiens_DBUpdates SET Value = 1 WHERE Name = 'Permanent_Ruins';
